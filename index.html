@@ -92,7 +92,7 @@ function boot(Chess) {
   let profile = {elo:800,win:0,draw:0,loss:0,recent:[]};
   let selected = null, pending = null, thinking = false, generation = 0, storage = true;
   let worker = null, connecting = null, waiting = null, engine = 'idle';
-  const engineURL = new URL('./stockfish-17.1-lite-single-03e3232.js',import.meta.url);
+  const engineURL = new URL('./stockfish-19-lite-single.js', import.meta.url);
   const squareEl = square => board.querySelector(`[data-square='${square}']`);
   const slim = m => m.promotion ? {from:m.from,to:m.to,promotion:m.promotion} : {from:m.from,to:m.to};
   try {
